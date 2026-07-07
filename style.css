@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+#space-tortuga {
+  width: 50vw;
+  height: 50vh;
+  position: absolute; /* Asegura que cubra todo el fondo */
+  top: 0;
+  left: 0;
+}
+
+.frase-espacial {
+  color: #ffffff;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  font-size: 22px;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8),
+    0 0 20px rgba(255, 255, 255, 0.4);
+  pointer-events: none; /* Evita que el texto bloquee el movimiento del mouse */
+  white-space: nowrap;
+}
